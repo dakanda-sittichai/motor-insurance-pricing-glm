@@ -5,7 +5,7 @@ library(tidyverse)   # รวม readr, dplyr, ggplot2 และ %>% ไว้�
 library(skimr)
 
 freq <- read_csv("Downloads/freMTPL2freq.csv")
-View(freq)
+#View(freq)
 glimpse(freq)
 # ==========================================
 # 2. เช็กค่าว่าง & ข้อมูลซ้ำ
@@ -72,9 +72,12 @@ area_tbl <- freq %>%
   )
 
 print(area_tbl)  # เห็นจำนวนคนและ Exposure ก่อนอ่านกราฟ
-
+overall_freq <- sum(freq$ClaimNb) / sum(freq$Exposure) * 100
 ggplot(area_tbl, aes(x = Area, y = claim_freq)) +
   geom_col(fill = "steelblue") +
   geom_hline(yintercept = overall_freq, linetype = "dashed", color = "red") +
   labs(title = "Claim Frequency by Area", y = "Claims per 100 Policy-Years") +
   theme_minimal()
+# ==========================================
+dir.create("data", showWarnings = FALSE)
+saveRDS(freq, "data/freq_step1.rds")
