@@ -2,7 +2,7 @@
 # 1.โหลดข้อมูลและดูโครงสร้าง
 #==========================================
 library(tidyverse)
-sev <- read_csv("Downloads/freMTPL2sev.csv")
+sev <- read_csv("freMTPL2sev.csv")
 glimpse(sev)
 nrow(sev)
 #==========================================

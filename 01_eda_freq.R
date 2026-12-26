@@ -4,7 +4,7 @@
 library(tidyverse)   # รวม readr, dplyr, ggplot2 และ %>% ไว้ครบ
 library(skimr)
 
-freq <- read_csv("Downloads/freMTPL2freq.csv")
+freq <- read_csv("freMTPL2freq.csv")
 #View(freq)
 glimpse(freq)
 # ==========================================
@@ -81,3 +81,4 @@ ggplot(area_tbl, aes(x = Area, y = claim_freq)) +
 # ==========================================
 dir.create("data", showWarnings = FALSE)
 saveRDS(freq, "data/freq_step1.rds")
+
