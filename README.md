@@ -40,8 +40,12 @@ Pure premium model for French motor third-party liability insurance
 m2 selected. Pearson dispersion 1.67 (mild overdispersion): quasi-Poisson SEs used
 to judge significance.
 
+
 ![Frequency lift](figures/lift_freq.png)
+
+
 ![Actual vs predicted by driver age](figures/actual_vs_pred_age.png)
+
 
 ### Severity model
 Weighted Gamma deviance on test: 1.351 (intercept only) vs 1.351-1.395 for models
@@ -52,7 +56,9 @@ with covariates (weighted RMSE also unchanged). Constant severity used: 1952.57 
 - Predicted total claim cost on the test set was about 5.7% below actual
 - Lift (highest vs lowest decile, actual cost): 5.196x 
 
+
 ![Pure premium lift](figures/lift_pure_premium.png)
+
 
 ## Limitations
 - Severity is a constant, so pure premium relativities equal frequency relativities
