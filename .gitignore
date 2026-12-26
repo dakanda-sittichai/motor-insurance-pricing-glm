@@ -2,3 +2,6 @@
 *.rds
 data/
 models/
+.DS_Store
+.Rapp.history
+README.html
